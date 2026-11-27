@@ -1,0 +1,6 @@
+{
+  "name": "ARTALOG — PT Armada Transport Logistik",
+  "description": "Oversize Load & Over Dimensional Cargo (ODC) Specialist. Solusi transportasi darat, laut (LCT & Tug-Barge), dan bongkar muat pelabuhan terintegrasi di seluruh Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
